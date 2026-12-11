@@ -66,26 +66,25 @@ vyuha invest backtest --quick               # skip robustness
 ## 🔴 Live Forward Test Performance
 
 <!-- LIVE_STATS_START -->
-> **Last Updated:** `2026-12-06` | **Total Value:** `₹97,071.49` | **Cash:** `₹55,651.23`
+> **Last Updated:** `2026-12-11` | **Total Value:** `₹95,626.66` | **Cash:** `₹73,601.28`
 
 <div align="center">
 
 | Metric | Value | Graphic |
 |---|---|---|
-| **Net PnL** | 🔴 ₹-5,928.51 (-5.76%) | - |
+| **Net PnL** | 🔴 ₹-7,373.34 (-7.16%) | - |
 | **Win Rate** | 0.0% | ░░░░░░░░░░░░░░░ |
-| **Max Drawdown** | -2.93% | ██░░░░░░░░░░░░░ |
-| **Portfolio Heat** | 2.86% / 6.00% | ███████░░░░░░░░ |
+| **Max Drawdown** | -4.37% | ███░░░░░░░░░░░░ |
+| **Portfolio Heat** | 2.00% / 6.00% | █████░░░░░░░░░░ |
 
 </div>
 
-### 💼 Current Open Positions (3 / 8)
+### 💼 Current Open Positions (2 / 8)
 
 | Symbol | Qty | Avg Buy | Trailing Stop | Risk/Share | Pattern |
 |---|---|---|---|---|---|
-| **TRENT** | 5 | ₹3,280.00 | ₹3,236.99 | ₹173.66 | `ORDER_BLOCK` |
-| **USHAMART** | 31 | ₹463.00 | ₹442.53 | ₹30.48 | `ORDER_BLOCK` |
 | **J&KBANK** | 72 | ₹153.00 | ₹139.56 | ₹13.44 | `ORDER_BLOCK` |
+| **ENGINERSIN** | 38 | ₹310.45 | ₹285.50 | ₹24.95 | `ORDER_BLOCK` |
 <!-- LIVE_STATS_END -->
 
 <!-- ORDER_BLOCK_START -->
