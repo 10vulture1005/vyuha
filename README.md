@@ -66,15 +66,15 @@ vyuha invest backtest --quick               # skip robustness
 ## 🔴 Live Forward Test Performance
 
 <!-- LIVE_STATS_START -->
-> **Last Updated:** `2026-12-15` | **Total Value:** `₹95,245.42` | **Cash:** `₹73,601.28`
+> **Last Updated:** `2026-12-16` | **Total Value:** `₹95,288.50` | **Cash:** `₹73,601.28`
 
 <div align="center">
 
 | Metric | Value | Graphic |
 |---|---|---|
-| **Net PnL** | 🔴 ₹-7,754.58 (-7.53%) | - |
+| **Net PnL** | 🔴 ₹-7,711.50 (-7.49%) | - |
 | **Win Rate** | 0.0% | ░░░░░░░░░░░░░░░ |
-| **Max Drawdown** | -4.75% | ████░░░░░░░░░░░ |
+| **Max Drawdown** | -4.71% | ████░░░░░░░░░░░ |
 | **Portfolio Heat** | 2.01% / 6.00% | █████░░░░░░░░░░ |
 
 </div>
