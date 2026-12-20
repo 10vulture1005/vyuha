@@ -66,7 +66,7 @@ vyuha invest backtest --quick               # skip robustness
 ## 🔴 Live Forward Test Performance
 
 <!-- LIVE_STATS_START -->
-> **Last Updated:** `2026-12-18` | **Total Value:** `₹94,801.20` | **Cash:** `₹48,845.07`
+> **Last Updated:** `2026-12-20` | **Total Value:** `₹94,801.20` | **Cash:** `₹48,845.07`
 
 <div align="center">
 
@@ -86,7 +86,7 @@ vyuha invest backtest --quick               # skip robustness
 | **SCHNEIDER** | 11 | ₹1,054.60 | ₹970.24 | ₹84.36 | `ORDER_BLOCK` |
 | **J&KBANK** | 72 | ₹153.00 | ₹139.56 | ₹13.44 | `ORDER_BLOCK` |
 | **ENGINERSIN** | 38 | ₹310.45 | ₹285.50 | ₹24.95 | `ORDER_BLOCK` |
-| **NAM-INDIA** | 13 | ₹1,010.00 | ₹938.43 | ₹71.57 | `ORDER_BLOCK` |
+| **NAM-INDIA** | 13 | ₹1,010.00 | ₹949.94 | ₹71.57 | `ORDER_BLOCK` |
 <!-- LIVE_STATS_END -->
 
 <!-- ORDER_BLOCK_START -->
