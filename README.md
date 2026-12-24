@@ -66,16 +66,16 @@ vyuha invest backtest --quick               # skip robustness
 ## 🔴 Live Forward Test Performance
 
 <!-- LIVE_STATS_START -->
-> **Last Updated:** `2026-12-23` | **Total Value:** `₹94,699.49` | **Cash:** `₹47,162.44`
+> **Last Updated:** `2026-12-24` | **Total Value:** `₹95,252.00` | **Cash:** `₹47,162.44`
 
 <div align="center">
 
 | Metric | Value | Graphic |
 |---|---|---|
-| **Net PnL** | 🔴 ₹-8,300.51 (-8.06%) | - |
+| **Net PnL** | 🔴 ₹-7,748.00 (-7.52%) | - |
 | **Win Rate** | 0.0% | ░░░░░░░░░░░░░░░ |
-| **Max Drawdown** | -5.30% | ████░░░░░░░░░░░ |
-| **Portfolio Heat** | 3.96% / 6.00% | ██████████░░░░░ |
+| **Max Drawdown** | -4.75% | ████░░░░░░░░░░░ |
+| **Portfolio Heat** | 3.94% / 6.00% | ██████████░░░░░ |
 
 </div>
 
@@ -85,7 +85,7 @@ vyuha invest backtest --quick               # skip robustness
 |---|---|---|---|---|---|
 | **SCHNEIDER** | 11 | ₹1,054.60 | ₹981.62 | ₹84.36 | `ORDER_BLOCK` |
 | **J&KBANK** | 82 | ₹139.65 | ₹128.13 | ₹11.52 | `ORDER_BLOCK` |
-| **ENGINERSIN** | 38 | ₹310.45 | ₹301.63 | ₹24.95 | `ORDER_BLOCK` |
+| **ENGINERSIN** | 38 | ₹310.45 | ₹303.53 | ₹24.95 | `ORDER_BLOCK` |
 | **NAM-INDIA** | 13 | ₹1,010.00 | ₹949.94 | ₹71.57 | `ORDER_BLOCK` |
 <!-- LIVE_STATS_END -->
 
