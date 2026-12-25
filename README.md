@@ -66,7 +66,7 @@ vyuha invest backtest --quick               # skip robustness
 ## 🔴 Live Forward Test Performance
 
 <!-- LIVE_STATS_START -->
-> **Last Updated:** `2026-12-24` | **Total Value:** `₹95,252.00` | **Cash:** `₹47,162.44`
+> **Last Updated:** `2026-12-25` | **Total Value:** `₹95,252.00` | **Cash:** `₹47,162.44`
 
 <div align="center">
 
